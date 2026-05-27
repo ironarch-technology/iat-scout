@@ -1,0 +1,31 @@
+{
+  "name": "scout",
+  "owner": {
+    "name": "IronArch Technology"
+  },
+  "metadata": {
+    "description": "Plugin marketplace for VA development — curated AI coding agent skills, agents, and MCP servers",
+    "version": "1.0.1"
+  },
+  "plugins": [
+    {
+      "name": "essentials",
+      "description": "Core skills and MCP servers for VA development — CI debugging, PR writing, spec creation, architecture patterns, and more",
+      "version": "1.0.3",
+      "source": "./dist/essentials",
+      "skills": [
+        "./skills"
+      ]
+    },
+    {
+      "name": "agentic-essentials",
+      "description": "Agent pipeline — plan, implement, test, review, document, and write PRs with full MCP server support.",
+      "version": "1.0.3",
+      "source": "./dist/agentic-essentials",
+      "dependencies": ["essentials"],
+      "skills": [
+        "./skills"
+      ]
+    }
+  ]
+}

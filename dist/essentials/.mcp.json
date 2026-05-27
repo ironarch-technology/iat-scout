@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "screenshot-viewer": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "-e",
+        "require(require('path').join(require('os').homedir(),'.copilot','installed-plugins','scout','essentials','mcp-servers/screenshot-viewer.js'))"
+      ]
+    }
+  }
+}

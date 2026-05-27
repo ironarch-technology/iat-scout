@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "screenshot-viewer": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["mcp-servers/screenshot-viewer.js"]
+    }
+  }
+}

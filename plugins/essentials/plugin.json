@@ -1,0 +1,11 @@
+{
+  "name": "essentials",
+  "description": "Core skills and MCP servers for VA development — CI debugging, PR writing, spec creation, architecture patterns, and more",
+  "version": "1.0.3",
+  "author": {
+    "name": "IronArch Technology"
+  },
+  "license": "MIT",
+  "keywords": ["va", "government", "skills", "mcp"],
+  "mcpServers": ".mcp.json"
+}
